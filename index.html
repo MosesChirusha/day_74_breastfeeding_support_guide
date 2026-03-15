@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nurture — Breastfeeding Support Guide</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400;1,600&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page">
+
+  <!-- Hero -->
+  <div class="hero">
+    <div class="hero-tag">Day 074 · Healthcare</div>
+    <h1>Nurture<br><em>Breastfeeding Guide</em></h1>
+    <p class="hero-sub">A gentle, evidence-based companion for your breastfeeding journey — from first latch to confident feeding.</p>
+    <div class="disclaimer">This guide is for informational support only. Always consult your midwife, lactation consultant, or healthcare provider for personal medical advice.</div>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="nav">
+    <button class="nav-tab active" onclick="showSection('basics', this)">The Basics</button>
+    <button class="nav-tab" onclick="showSection('positions', this)">Positions & Latch</button>
+    <button class="nav-tab" onclick="showSection('troubleshoot', this)">Troubleshooter</button>
+    <button class="nav-tab" onclick="showSection('tracker', this)">Feed Tracker</button>
+    <button class="nav-tab" onclick="showSection('milestones', this)">Milestones</button>
+  </nav>
+
+  <!-- ─── BASICS ─────────────────────────────────────────────── -->
+  <div id="sec-basics" class="section active">
+    <div class="section-intro">
+      <h2>Getting Started</h2>
+      <p>Breastfeeding is natural, but it can take time to establish. Understanding the fundamentals helps you feel confident and prepared in those early days.</p>
+    </div>
+
+    <div class="card-grid">
+      <div class="card">
+        <div class="card-icon"></div>
+        <h3>The First Hour</h3>
+        <p>Skin-to-skin contact immediately after birth encourages your newborn's natural feeding instincts. Offer the breast within the first hour whenever possible.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon"></div>
+        <h3>Colostrum</h3>
+        <p>Your first milk is golden, thick, and packed with antibodies. Small amounts are perfectly normal — your newborn's stomach is the size of a marble.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon"></div>
+        <h3>How Often to Feed</h3>
+        <p>Newborns typically feed 8–12 times in 24 hours. Feed on demand — watch for hunger cues like rooting, lip-smacking, and hand-to-mouth movement.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon"></div>
+        <h3>Feed Duration</h3>
+        <p>Each feeding can last 10–45 minutes. Let your baby finish the first breast before offering the second. A satisfied baby will naturally detach.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon"></div>
+        <h3>Milk Supply</h3>
+        <p>Supply works on demand. The more your baby feeds, the more milk you produce. Frequent feeding in the early weeks establishes a strong supply.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon"></div>
+        <h3>Staying Hydrated</h3>
+        <p>Drink to thirst — have a glass of water each time you sit down to feed. Adequate hydration supports milk production and your own energy levels.</p>
+      </div>
+    </div>
+
+    <div class="ornament"></div>
+
+    <div class="info-box">
+      <strong>Signs your baby is feeding well:</strong> You can hear swallowing, your baby seems satisfied after feeds, has 6+ wet nappies per day after day 4, and is regaining their birth weight by 2 weeks.
+    </div>
+
+    <div class="card-grid">
+      <div class="card">
+        <div class="card-icon"></div>
+        <h3>Hunger Cues</h3>
+        <p>Early cues include stirring, opening the mouth, turning the head. Crying is a late hunger cue — try to feed before your baby becomes too distressed to latch easily.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon"></div>
+        <h3>Sleepy Babies</h3>
+        <p>Newborns can be very sleepy, especially in the first days. Try undressing, skin-to-skin, or gently stroking their cheek to encourage feeding.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon"></div>
+        <h3>Breast Alternation</h3>
+        <p>Start each feed on the breast you ended on last time. This ensures both breasts receive equal stimulation and helps balance your supply.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ─── POSITIONS ──────────────────────────────────────────── -->
+  <div id="sec-positions" class="section">
+    <div class="section-intro">
+      <h2>Positions & Latch</h2>
+      <p>A comfortable position and a deep latch are the foundation of pain-free, effective feeding. Explore these common holds to find what works for you.</p>
+    </div>
+
+    <div class="position-grid">
+      <div class="position-card" onclick="showPosition('cradle')">
+        <div class="pos-icon">🤱</div>
+        <h4>Cradle Hold</h4>
+        <p>Classic & popular</p>
+      </div>
+      <div class="position-card" onclick="showPosition('football')">
+        <div class="pos-icon">🏈</div>
+        <h4>Football Hold</h4>
+        <p>Great after C-section</p>
+      </div>
+      <div class="position-card" onclick="showPosition('sidelying')">
+        <div class="pos-icon">🛌</div>
+        <h4>Side-Lying</h4>
+        <p>Rest while feeding</p>
+      </div>
+      <div class="position-card" onclick="showPosition('biological')">
+        <div class="pos-icon">🌿</div>
+        <h4>Biological Nurturing</h4>
+        <p>Uses baby's instincts</p>
+      </div>
+      <div class="position-card" onclick="showPosition('crosscradle')">
+        <div class="pos-icon">✋</div>
+        <h4>Cross-Cradle</h4>
+        <p>More latch control</p>
+      </div>
+    </div>
+
+    <div id="pos-detail" class="position-detail"></div>
+
+    <div class="ornament">✦ ✦ ✦</div>
+
+    <div class="section-intro" style="margin-bottom:20px;">
+      <h2>Achieving a Deep Latch</h2>
+      <p>A good latch is the single most important factor for comfortable, effective breastfeeding.</p>
+    </div>
+
+    <div class="tracker-card">
+      <h3>The Perfect Latch — Step by Step</h3>
+      <ul class="steps-list">
+        <li>Hold your baby tummy-to-tummy with you, their nose level with your nipple.</li>
+        <li>Support your breast with your hand in a "C" or "U" shape — thumb on top, fingers below, away from the areola.</li>
+        <li>Wait until your baby opens their mouth wide — as wide as a yawn.</li>
+        <li>Bring your baby onto the breast (not the breast to the baby), aiming your nipple toward the roof of their mouth.</li>
+        <li>Your baby should take in a large mouthful of areola — more of the lower areola than upper. Their chin should touch your breast.</li>
+        <li>You should feel strong pulling, not pinching or pain. If it hurts, gently break the suction with a clean finger and try again.</li>
+      </ul>
+    </div>
+
+    <div class="info-box">
+      <strong>Signs of a good latch:</strong> Baby's lips are flanged outward (like fish lips), you can see more areola above their top lip than below, their chin is pressed into your breast, and feeding is comfortable for you.
+    </div>
+  </div>
+
+  <!-- ─── TROUBLESHOOTER ─────────────────────────────────────── -->
+  <div id="sec-troubleshoot" class="section">
+    <div class="section-intro">
+      <h2>Troubleshooter</h2>
+      <p>Select your concern below for practical, evidence-based guidance. Remember — most challenges are temporary and very treatable.</p>
+    </div>
+
+    <div class="troubleshoot-grid">
+      <button class="issue-btn" onclick="showIssue('pain')">
+        <span class="i-icon">😣</span>
+        <span class="i-title">Nipple Pain</span>
+        <span class="i-sub">Soreness or cracking</span>
+      </button>
+      <button class="issue-btn" onclick="showIssue('supply')">
+        <span class="i-icon">📉</span>
+        <span class="i-title">Low Supply</span>
+        <span class="i-sub">Not enough milk</span>
+      </button>
+      <button class="issue-btn" onclick="showIssue('engorgement')">
+        <span class="i-icon">🔴</span>
+        <span class="i-title">Engorgement</span>
+        <span class="i-sub">Breasts feel overfull</span>
+      </button>
+      <button class="issue-btn" onclick="showIssue('mastitis')">
+        <span class="i-icon">🌡️</span>
+        <span class="i-title">Mastitis</span>
+        <span class="i-sub">Flu-like, hard lump</span>
+      </button>
+      <button class="issue-btn" onclick="showIssue('latch')">
+        <span class="i-icon">👄</span>
+        <span class="i-title">Latch Difficulty</span>
+        <span class="i-sub">Baby won't latch</span>
+      </button>
+      <button class="issue-btn" onclick="showIssue('cluster')">
+        <span class="i-icon">🔄</span>
+        <span class="i-title">Cluster Feeding</span>
+        <span class="i-sub">Feeding constantly</span>
+      </button>
+      <button class="issue-btn" onclick="showIssue('oversupply')">
+        <span class="i-icon">📈</span>
+        <span class="i-title">Oversupply</span>
+        <span class="i-sub">Too much milk</span>
+      </button>
+      <button class="issue-btn" onclick="showIssue('plugged')">
+        <span class="i-icon">🔵</span>
+        <span class="i-title">Plugged Duct</span>
+        <span class="i-sub">Tender lump</span>
+      </button>
+    </div>
+
+    <div id="issue-detail" class="issue-solution"></div>
+  </div>
+
+  <!-- ─── TRACKER ────────────────────────────────────────────── -->
+  <div id="sec-tracker" class="section">
+    <div class="section-intro">
+      <h2>Feed Tracker</h2>
+      <p>Log today's feeds to spot patterns and reassure yourself that your baby is getting enough. Click any time slot to record a feed.</p>
+    </div>
+
+    <div class="tracker-card">
+      <h3>Today's Feeds — <span id="today-date"></span></h3>
+      <div class="feed-log" id="feedLog"></div>
+      <div class="stats-row">
+        <div class="stat-box">
+          <div class="stat-num" id="stat-feeds">0</div>
+          <div class="stat-label">Feeds Today</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-num" id="stat-mins">0</div>
+          <div class="stat-label">Total Minutes</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-num" id="stat-left">0</div>
+          <div class="stat-label">Left Breast</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-num" id="stat-right">0</div>
+          <div class="stat-label">Right Breast</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="info-box">
+      <strong>What to aim for:</strong> Newborns typically feed 8–12 times in 24 hours. If you're logging fewer than 6 feeds or your baby seems unsatisfied, speak to your midwife or health visitor.
+    </div>
+  </div>
+
+  <!-- ─── MILESTONES ─────────────────────────────────────────── -->
+  <div id="sec-milestones" class="section">
+    <div class="section-intro">
+      <h2>Your Breastfeeding Journey</h2>
+      <p>Every week brings new changes. Here's what to expect as you and your baby grow together.</p>
+    </div>
+
+    <div class="milestone-timeline">
+      <div class="milestone reached">
+        <div class="milestone-week">Days 1–3</div>
+        <h4>Colostrum & First Latch</h4>
+        <p>Your body produces colostrum — small, concentrated feeds full of antibodies. Focus on skin-to-skin and learning your baby's hunger cues.</p>
+      </div>
+      <div class="milestone reached">
+        <div class="milestone-week">Days 3–5</div>
+        <h4>Milk "Coming In"</h4>
+        <p>Your milk transitions from colostrum and your breasts may feel full or engorged. Frequent feeding helps regulate supply and relieve discomfort.</p>
+      </div>
+      <div class="milestone">
+        <div class="milestone-week">Week 1–2</div>
+        <h4>Establishing Supply</h4>
+        <p>Supply and demand begins to synchronise. Your baby should return to birth weight by day 10–14. Feeding 8–12 times daily is normal and important.</p>
+      </div>
+      <div class="milestone">
+        <div class="milestone-week">Week 3–6</div>
+        <h4>Growth Spurts</h4>
+        <p>Expect cluster feeding around weeks 3, 6, and 12. Your baby feeds more frequently to boost supply — this is normal and temporary, lasting 2–3 days.</p>
+      </div>
+      <div class="milestone">
+        <div class="milestone-week">6 Weeks</div>
+        <h4>Finding Your Rhythm</h4>
+        <p>Many mothers find feeding becomes more comfortable and predictable around 6 weeks. Supply is usually well established and feeds become more efficient.</p>
+      </div>
+      <div class="milestone">
+        <div class="milestone-week">3 Months</div>
+        <h4>Supply Regulates</h4>
+        <p>Your breasts may feel softer and less full — this doesn't mean supply has dropped. Your body has learned to produce exactly what your baby needs.</p>
+      </div>
+      <div class="milestone">
+        <div class="milestone-week">6 Months</div>
+        <h4>WHO Exclusive BF Goal</h4>
+        <p>The World Health Organisation recommends exclusive breastfeeding for the first 6 months. Solid foods begin alongside continued breastfeeding.</p>
+      </div>
+      <div class="milestone">
+        <div class="milestone-week">6–24 Months</div>
+        <h4>Complementary Feeding</h4>
+        <p>Breastfeeding continues alongside solid foods. Your milk adapts to your growing child's needs and continues to provide immunity and comfort.</p>
+      </div>
+      <div class="milestone">
+        <div class="milestone-week">Weaning</div>
+        <h4>When You're Both Ready</h4>
+        <p>Weaning can happen gradually at any time. Slow, gentle reduction is easiest for both of you. There is no single "right time" — follow your instincts.</p>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<!-- Feed Log Modal -->
+<div class="feed-modal" id="feedModal">
+  <div class="modal-box">
+    <h3>Log a Feed</h3>
+    <div class="modal-field">
+      <label>Time</label>
+      <input type="time" id="feedTime">
+    </div>
+    <div class="modal-field">
+      <label>Duration (minutes)</label>
+      <input type="number" id="feedDuration" min="1" max="90" placeholder="e.g. 20">
+    </div>
+    <div class="modal-field">
+      <label>Side</label>
+      <select id="feedSide">
+        <option value="left">Left</option>
+        <option value="right">Right</option>
+        <option value="both">Both</option>
+      </select>
+    </div>
+    <div class="modal-btns">
+      <button class="btn-secondary" onclick="closeModal()">Cancel</button>
+      <button class="btn-primary" onclick="logFeed()">Save Feed</button>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
